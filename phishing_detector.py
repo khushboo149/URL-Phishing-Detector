@@ -22,12 +22,12 @@ import plotly.express as px
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import (
-    accuracy_score, precision_score, recsall_score, f1_score,
+    accuracy_score, precision_score, recall_score, f1_score,
     roc_auc_score, confusion_matrix, roc_curve
 )
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
-DATA_PATH    = r"C:\Users\khush\Downloads\PhiUSIIL_Phishing_URL_Dataset.csv"
+DATA_PATH    = r"/Users/rishirajpal/Desktop/pbl-6/PhiUSIIL_Phishing_URL_Dataset.csv"
 SAMPLE_N     = 30_000
 TEST_SIZE    = 0.20
 RANDOM_STATE = 42
